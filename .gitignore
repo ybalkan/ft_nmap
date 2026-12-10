@@ -1,0 +1,9 @@
+*.o
+*.d
+/ft_nmap
+/build/
+*.tmp
+*.swp
+.DS_Store
+.idea/
+.vscode/
